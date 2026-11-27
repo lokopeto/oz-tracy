@@ -1,4 +1,4 @@
-package main
+package oz_tracy
 
 import tracy "tracy"
 import "core:c"
